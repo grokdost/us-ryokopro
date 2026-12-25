@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://us-ryokopro.onrender.com/sitemap.xml
